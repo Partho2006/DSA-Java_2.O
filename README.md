@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0231-power-of-two) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
@@ -133,6 +134,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0162-find-peak-element) |
@@ -237,4 +239,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0005-longest-palindromic-substring) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
