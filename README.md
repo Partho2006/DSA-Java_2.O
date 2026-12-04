@@ -34,6 +34,7 @@
 | [0169-majority-element](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0229-majority-element-ii) |
+| [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0560-subarray-sum-equals-k) |
@@ -63,6 +64,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0189-rotate-array) |
+| [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -84,6 +86,7 @@
 | [0169-majority-element](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -179,6 +182,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
@@ -243,4 +247,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0069-sqrtx) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
