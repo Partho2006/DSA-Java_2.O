@@ -21,6 +21,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0078-subsets) |
@@ -122,6 +123,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
 | [0152-maximum-product-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0152-maximum-product-subarray) |
 ## Simulation
 |  |
@@ -183,6 +185,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
