@@ -41,6 +41,7 @@
 | [0645-set-mismatch](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -183,6 +184,7 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
