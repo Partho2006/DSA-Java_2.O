@@ -35,6 +35,7 @@
 | [0169-majority-element](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0229-majority-element-ii) |
+| [0435-non-overlapping-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0503-next-greater-element-ii) |
@@ -87,6 +88,7 @@
 | [0088-merge-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0229-majority-element-ii) |
+| [0435-non-overlapping-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0645-set-mismatch) |
@@ -125,6 +127,7 @@
 | [0053-maximum-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
 | [0152-maximum-product-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0435-non-overlapping-intervals) |
 ## Simulation
 |  |
 | ------- |
@@ -186,6 +189,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
