@@ -23,6 +23,7 @@
 | [0053-maximum-subarray](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0081-search-in-rotated-sorted-array-ii) |
