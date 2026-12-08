@@ -53,6 +53,7 @@
 | [1539-kth-missing-positive-number](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
 | ------- |
@@ -73,6 +74,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -94,6 +96,7 @@
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0977-squares-of-a-sorted-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Hash Table
 |  |
 | ------- |
@@ -138,6 +141,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0560-subarray-sum-equals-k) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Search
 |  |
 | ------- |
@@ -194,6 +198,7 @@
 | [0455-assign-cookies](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Partho2006/DSA-Java_2.O/tree/master/1903-largest-odd-number-in-string) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Trie
 |  |
 | ------- |
@@ -206,6 +211,7 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Partho2006/DSA-Java_2.O/tree/master/0451-sort-characters-by-frequency) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Partho2006/DSA-Java_2.O/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bucket Sort
 |  |
 | ------- |
